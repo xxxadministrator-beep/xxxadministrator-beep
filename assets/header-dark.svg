@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 228" width="1200" height="228" role="img" aria-label="Xu (Drum Tower) — AI Agent Runtimes, Multimodal Graph RAG, Local-First Android">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="55%" stop-color="#11161d" />
+      <stop offset="100%" stop-color="#0d1219" />
+    </linearGradient>
+    <pattern id="dots-dark" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#8b949e" fill-opacity="0.19" />
+    </pattern>
+    <linearGradient id="mask-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" />
+      <stop offset="38%" stop-color="#000000" />
+      <stop offset="68%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <mask id="dots-mask-dark">
+      <rect x="0" y="0" width="1200" height="228" fill="url(#mask-grad-dark)" />
+    </mask>
+    <linearGradient id="accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0.06" />
+    </linearGradient>
+    <clipPath id="clip-dark">
+      <rect x="0.5" y="0.5" width="1199" height="227" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-dark)">
+    <!-- Base surface -->
+    <rect x="0" y="0" width="1200" height="228" fill="url(#bg-dark)" />
+    <!-- Whisper-quiet architectural dot field (seamless mask) -->
+    <rect x="0" y="0" width="1200" height="228" fill="url(#dots-dark)" mask="url(#dots-mask-dark)" />
+
+    <!-- Subtle top accent hairline -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#accent-dark)" />
+
+    <!-- Left column: Identity & Positioning -->
+    <circle cx="56" cy="52" r="3.5" fill="#58a6ff" />
+    <text x="69" y="56"
+          font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'
+          font-size="11.5" letter-spacing="1.6" fill="#7d8590">
+      GITHUB.COM/XXXADMINISTRATOR-BEEP
+    </text>
+
+    <text x="52" y="114"
+          font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif'
+          font-size="40" font-weight="600" letter-spacing="-0.6" fill="#f0f6fc">
+      Xu <tspan fill="#484f58" font-weight="300">·</tspan> <tspan font-weight="400" fill="#c9d1d9">Drum Tower</tspan>
+    </text>
+
+    <text x="54" y="150"
+          font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif'
+          font-size="16.5" font-weight="450" fill="#8b949e">
+      AI Agent Runtimes  ·  Multimodal Graph RAG  ·  Local-First Android
+    </text>
+
+    <line x1="54" y1="176" x2="730" y2="176" stroke="#30363d" stroke-width="1" stroke-opacity="0.85" />
+
+    <text x="54" y="198"
+          font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'
+          font-size="11" letter-spacing="0.4" fill="#7d8590">
+      Measure real cost   /   Determinism at the boundary   /   Local-first state
+    </text>
+
+    <!-- Vertical divider -->
+    <line x1="786" y1="40" x2="786" y2="198" stroke="#30363d" stroke-width="1" />
+
+    <!-- Right column: Minimal monograph index -->
+    <text x="822" y="56"
+          font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'
+          font-size="10.5" letter-spacing="1.6" fill="#6e7681">
+      SELECTED SYSTEMS
+    </text>
+
+    <!-- Row 1: minicode -->
+    <line x1="822" y1="70" x2="1144" y2="70" stroke="#21262d" stroke-width="1" />
+    <rect x="822" y="86" width="3" height="14" rx="1.5" fill="#58a6ff" />
+    <text x="836" y="98"
+          font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'
+          font-size="13.5" font-weight="600" fill="#e6edf3">
+      minicode
+    </text>
+    <text x="1144" y="98" text-anchor="end"
+          font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'
+          font-size="11.5" fill="#8b949e">
+      Agent Runtime · Python
+    </text>
+
+    <!-- Row 2: chronograph-rag -->
+    <line x1="822" y1="114" x2="1144" y2="114" stroke="#21262d" stroke-width="1" />
+    <rect x="822" y="130" width="3" height="14" rx="1.5" fill="#3fb950" />
+    <text x="836" y="142"
+          font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'
+          font-size="13.5" font-weight="600" fill="#e6edf3">
+      chronograph-rag
+    </text>
+    <text x="1144" y="142" text-anchor="end"
+          font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'
+          font-size="11.5" fill="#8b949e">
+      Multimodal RAG · ONNX
+    </text>
+
+    <!-- Row 3: Auri -->
+    <line x1="822" y1="158" x2="1144" y2="158" stroke="#21262d" stroke-width="1" />
+    <rect x="822" y="174" width="3" height="14" rx="1.5" fill="#a371f7" />
+    <text x="836" y="186"
+          font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'
+          font-size="13.5" font-weight="600" fill="#e6edf3">
+      Auri
+    </text>
+    <text x="1144" y="186" text-anchor="end"
+          font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'
+          font-size="11.5" fill="#8b949e">
+      Audio Companion · Kotlin
+    </text>
+
+    <line x1="822" y1="200" x2="1144" y2="200" stroke="#21262d" stroke-width="1" />
+  </g>
+
+  <!-- Crisp outer hairline frame -->
+  <rect x="0.5" y="0.5" width="1199" height="227" rx="12" fill="none" stroke="#30363d" stroke-width="1" />
+</svg>
